@@ -24,6 +24,11 @@ li {
 .container {
   margin: 0 50px;
 }
+@media screen and (max-width: 768px) {
+  .container {
+    margin: 0 15px;
+  }
+}
 
 .sub-title {
   font-size: 32px;
@@ -36,11 +41,26 @@ li {
   margin-bottom: 15px;
 }
 
+.reservation-btn {
+  background-color: #735c00;
+  color: #fff;
+  padding: 10px 30px;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 15px;
+  margin: 10px;
+}
+
+.reservation-btn:hover {
+  color: #fff;
+  opacity: 0.8;
+}
+
 .head-menu {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 20px;
+  margin: 10px 0 10px 15px;
 }
 .head-menu .head-li {
   display: flex;
@@ -51,18 +71,6 @@ li {
     flex-direction: column;
     align-items: center;
   }
-}
-.head-menu .reservation-btn {
-  background-color: #735c00;
-  color: #fff;
-  padding: 10px 30px;
-  text-decoration: none;
-  font-size: 14px;
-  border-radius: 15px;
-}
-.head-menu .reservation-btn:hover {
-  color: #fff;
-  opacity: 0.8;
 }
 
 .hum {
@@ -407,6 +415,24 @@ li {
   background-color: #d4af37;
 }
 
+.map {
+  max-width: 500px;
+  width: 30%;
+}
+@media screen and (max-width: 1000px) {
+  .map {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.map iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: block;
+  border: 0;
+}
+
 #contact {
   text-align: center;
 }
@@ -414,10 +440,20 @@ li {
   font-size: 56px;
   margin-bottom: 20px;
 }
+@media screen and (max-width: 768px) {
+  #contact h2 {
+    font-size: 40px;
+  }
+}
 #contact p {
   font-size: 16px;
   color: #735c00;
   margin-bottom: 20px;
+}
+@media screen and (max-width: 768px) {
+  #contact p {
+    font-size: 12px;
+  }
 }
 #contact .btns {
   display: flex;
@@ -427,7 +463,7 @@ li {
 #contact .btns input,
 #contact .btns textarea {
   border: 1px solid rgba(208, 197, 175, 0.5);
-  width: 500px;
+  width: 70%;
   margin-bottom: 15px;
 }
 #contact .btns .submit {
@@ -440,9 +476,15 @@ footer {
   background-color: #fcf2e9;
   padding: 20px 50px;
 }
+@media screen and (max-width: 768px) {
+  footer {
+    padding: 10px 15px;
+  }
+}
 footer .footer-menu {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   margin-bottom: 10px;
 }
 footer .footer-menu .footer-li {
@@ -450,7 +492,19 @@ footer .footer-menu .footer-li {
   gap: 30px;
   font-size: 14px;
 }
+@media screen and (max-width: 768px) {
+  footer .footer-menu .footer-li {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 10px;
+  }
+}
 footer .copy {
   font-size: 12px;
   text-align: center;
+}
+@media screen and (max-width: 768px) {
+  footer .copy {
+    font-size: 10px;
+  }
 }/*# sourceMappingURL=style.css.map */

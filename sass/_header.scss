@@ -1,0 +1,93 @@
+@use "mixin" as m;
+
+.head-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0 10px 15px;
+
+  .head-li {
+    display: flex;
+    gap: 25px;
+    @include m.sp {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}
+
+// ハンバーガーメニュー
+.hum {
+  width: 42px;
+  height: 35px;
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+  transition: all 0.5s;
+  display: none;
+  @include m.sp {
+    display: block;
+  }
+
+  span {
+    width: 100%;
+    height: 2px;
+    background-color: #735c00;
+    transition: all 0.5s;
+    position: absolute;
+
+    &:nth-child(1) {
+      top: 20%;
+    }
+    &:nth-child(2) {
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    &:nth-child(3) {
+      top: 80%;
+    }
+  }
+
+  &.open {
+    span {
+      background-color: #735c00;
+      position: absolute;
+      transition: 0.5s;
+
+      &:nth-child(1) {
+        top: 50%;
+        transform: translateY(-50%) rotate(45deg);
+      }
+      &:nth-child(2) {
+        opacity: 0;
+      }
+      &:nth-child(3) {
+        top: 50%;
+        transform: translateY(-50%) rotate(-45deg);
+      }
+    }
+  }
+}
+
+.hum-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  @include m.sp {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 350px;
+    height: 100vh;
+    background: #fcf2e9;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    transition: 0.4s;
+    z-index: 5;
+  }
+  &.active {
+    right: 0;
+  }
+}

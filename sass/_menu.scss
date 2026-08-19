@@ -1,0 +1,68 @@
+@use "mixin" as m;
+
+#menu {
+  margin-bottom: 100px;
+  .sub-title,
+  .min-title {
+    text-align: center;
+  }
+
+  .tab-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .tab {
+    padding: 15px 30px;
+    cursor: pointer;
+  }
+  .tab.active {
+    color: #735c00;
+  }
+  .tab-btn {
+    display: none;
+    padding: 30px;
+    @include m.tb {
+      padding: 0;
+    }
+  }
+  .tab-btn.active {
+    display: block;
+  }
+
+  .menu-item {
+    display: flex;
+    @include m.tb {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .menu-list {
+      margin: 50px;
+      .price {
+        color: #735c00;
+        font-size: 18px;
+        margin-left: 80px;
+      }
+      dt {
+        margin-bottom: 10px;
+      }
+      dd {
+        margin-bottom: 50px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+.menu-title {
+  font-size: 22px;
+}
+
+.menu-img {
+  max-width: 580px;
+  height: auto;
+  object-fit: contain;
+  @include m.tb {
+    width: 100%;
+  }
+}

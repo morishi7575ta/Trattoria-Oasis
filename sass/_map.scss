@@ -1,0 +1,16 @@
+@use "mixin" as m;
+
+.map {
+  max-width: 500px;
+  width: 30%;
+  @include m.tb {
+    width: 100%;
+    max-width: none;
+  }
+}
+.map iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: block;
+  border: 0;
+}

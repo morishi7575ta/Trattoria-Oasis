@@ -1,0 +1,35 @@
+@use "mixin" as m;
+
+footer {
+  background-color: #fcf2e9;
+  padding: 20px 50px;
+  @include m.sp {
+    padding: 10px 15px;
+  }
+
+  .footer-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+
+    .footer-li {
+      display: flex;
+      gap: 30px;
+      font-size: 14px;
+      @include m.sp {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 10px;
+      }
+    }
+  }
+
+  .copy {
+    font-size: 12px;
+    text-align: center;
+    @include m.sp {
+      font-size: 10px;
+    }
+  }
+}
